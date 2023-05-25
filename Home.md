@@ -1,9 +1,19 @@
-Welcome to the Connect-4 wiki!
-1. use yarn
-2. use the `prettier` vscode extension
-  - so that code looks the same to all and more nice
+# To Run ( use yarn )
 
-this setting
+<!-- `npm run dev` -->
+
+```
+If first time
+$ yarn
+
+To start the development on the local server
+$ yarn dev
+```
+
+# use the `prettier` vscode extension
+
+- so that code looks the same to all and more nice
+- this setting
 
 ```
 {
@@ -31,3 +41,16 @@ this setting
   "parser": "typescript"
 }
 ```
+
+# Technology
+
+## In Use
+
+-   [Nextjs + Tailwindcss + Typescript Template](https://github.com/withrvr/boilerplate-nextjs)
+-   [Next Js](http://reactjs.org/)
+-   [Tailwind Css](https://tailwindcss.com/)
+-   [Typescript](https://www.typescriptlang.org/)
+
+## Will Use
+
+-
