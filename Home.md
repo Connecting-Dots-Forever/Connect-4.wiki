@@ -1,9 +1,9 @@
-# How to contribute
+# How to Contribute
 
 - create your own branch ( main as the parent )
 - name it your name ( or the feature you working on )
-- then start developing it what ever you want
-....
+- then start developing what ever you want
+- ....
 - after that, you will only understand what to do / what is going on
 
 
